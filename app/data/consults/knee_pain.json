@@ -1,0 +1,126 @@
+{
+ "id": "knee_pain",
+ "title": "Knee pain, six months",
+ "blurb": "62-year-old woman with knee pain on stairs and morning stiffness. A short musculoskeletal consult with an NSAID, a supplement and an X-ray.",
+ "audio": "knee_pain.wav",
+ "patient": {
+  "name": "Demo patient C",
+  "age": "62",
+  "sex": "female"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "text": "Aaiye. Kya problem hai?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Doctor, dono ghutnon mein dard hai, chhah mahine se. Seedhi chadhne mein zyada."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Subah uthte waqt akadan hoti hai?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Haan, das minute tak. Phir theek ho jata hai."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Sujan hai? Laal hai?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Thodi sujan hai, laal nahi."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Koi aur dawa chal rahi hai? Sugar, BP?"
+  },
+  {
+   "speaker": "patient",
+   "text": "BP ki Telma 40 leti hoon. Sugar nahi hai."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Koi allergy?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Nahi, koi allergy nahi."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Ghutna check karta hoon. Crepitus hai dono side, movement mein dard. Ligament stable hai."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Yeh osteoarthritis lag raha hai, dono ghutnon mein."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Zerodol SP, ek tablet din mein do baar, khane ke baad, paanch din. Shelcal 500, ek tablet roz raat ko."
+  },
+  {
+   "speaker": "doctor",
+   "text": "X-ray dono ghutnon ka karwa lijiye, weight bearing view."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Wazan kam kariye, seedhi kam chadhiye, quadriceps exercise roz kariye. Garm paani se sikai kar sakti hain."
+  },
+  {
+   "speaker": "patient",
+   "text": "Theek hai. Dard ki dawa roz leni hai?"
+  },
+  {
+   "speaker": "doctor",
+   "text": "Nahi, paanch din ke baad zarurat par hi. Pet mein takleef ho to band kar dijiye."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Do hafte baad X-ray leke aaiye."
+  },
+  {
+   "speaker": "patient",
+   "text": "Ji doctor, thank you."
+  }
+ ],
+ "gold": {
+  "complaint": [
+   "knee pain"
+  ],
+  "duration": "6 months",
+  "past_medical": [],
+  "current_medication": [
+   "telma"
+  ],
+  "allergy": [],
+  "vitals": [],
+  "diagnosis": [
+   "osteoarthritis"
+  ],
+  "prescription": [
+   {
+    "drug": "zerodol sp",
+    "strength": "",
+    "frequency": "twice",
+    "duration": "5 days"
+   },
+   {
+    "drug": "shelcal",
+    "strength": "500",
+    "frequency": "once",
+    "duration": ""
+   }
+  ],
+  "investigations": [
+   "x-ray"
+  ],
+  "follow_up": [
+   "2 weeks",
+   "do hafte"
+  ]
+ },
+ "order": 3
+}
