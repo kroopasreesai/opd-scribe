@@ -1,0 +1,138 @@
+{
+ "id": "paediatric_cough",
+ "title": "Child with cough and fever",
+ "blurb": "Four-year-old with five days of cough and two of fever, mother answering for the child. Tests an attendant as historian, weight-based syrup doses and red flags.",
+ "audio": "paediatric_cough.wav",
+ "patient": {
+  "name": "Demo patient D",
+  "age": "4",
+  "sex": "male"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "text": "Aaiye. Bachche ko kya hua?"
+  },
+  {
+   "speaker": "attendant",
+   "text": "Doctor, paanch din se khansi hai. Do din se bukhar bhi."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Bukhar kitna aaya?"
+  },
+  {
+   "speaker": "attendant",
+   "text": "100.5 tak. Calpol syrup de diya tha."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Khansi mein saans phoolti hai? Raat ko zyada?"
+  },
+  {
+   "speaker": "attendant",
+   "text": "Raat ko zyada. Khelte waqt thodi saans phoolti hai."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Khana kha raha hai? Paani?"
+  },
+  {
+   "speaker": "attendant",
+   "text": "Khana kam, paani theek pi raha hai."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Koi allergy hai? Pehle bhi aisa hua?"
+  },
+  {
+   "speaker": "attendant",
+   "text": "Allergy nahi. Pichhle saal bhi khansi hui thi, nebulizer diya tha."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Weight check karta hoon. 15 kilo. Temperature 100.2. Saans 28, SpO2 97."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Chest mein wheeze hai, dono side. Gala thoda laal hai. Chest indrawing nahi hai."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Yeh viral wheeze lag raha hai, infection ke saath."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Asthalin syrup 5 ml, din mein teen baar, paanch din. Cheston syrup 5 ml raat ko, paanch din."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Dolo 250 syrup 5 ml, bukhar 100 se upar ho to, chhe ghante ke gap se."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Bhaap le lijiye din mein do baar. Paani zyada pilaiye. Thanda mat khilaiye."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Agar saans phoole, chest andar dhase, ya bukhar 48 ghante mein kam na ho, turant leke aaiye."
+  },
+  {
+   "speaker": "attendant",
+   "text": "Teen din baad dikhana hai?"
+  },
+  {
+   "speaker": "doctor",
+   "text": "Haan, teen din baad aa jaiye. Theek na lage to pehle bhi."
+  },
+  {
+   "speaker": "attendant",
+   "text": "Ji doctor, thank you."
+  }
+ ],
+ "gold": {
+  "complaint": [
+   "cough",
+   "fever"
+  ],
+  "duration": "5 days",
+  "past_medical": [],
+  "current_medication": [],
+  "allergy": [],
+  "vitals": [
+   "15",
+   "100.2",
+   "28",
+   "97"
+  ],
+  "diagnosis": [
+   "wheeze"
+  ],
+  "prescription": [
+   {
+    "drug": "asthalin",
+    "strength": "5 ml",
+    "frequency": "three times",
+    "duration": "5 days"
+   },
+   {
+    "drug": "cheston",
+    "strength": "5 ml",
+    "frequency": "once",
+    "duration": "5 days"
+   },
+   {
+    "drug": "dolo 250",
+    "strength": "5 ml",
+    "frequency": "as needed",
+    "duration": ""
+   }
+  ],
+  "investigations": [],
+  "follow_up": [
+   "3 days",
+   "teen din"
+  ]
+ },
+ "order": 1
+}
