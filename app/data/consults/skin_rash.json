@@ -1,0 +1,107 @@
+{
+ "id": "skin_rash",
+ "title": "Itchy rash on both arms",
+ "blurb": "30-year-old with a week of itchy rash after a new soap. A short dermatology consult with an antihistamine and a topical.",
+ "audio": "skin_rash.wav",
+ "patient": {
+  "name": "Demo patient H",
+  "age": "30",
+  "sex": "female"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "text": "Kya problem hai?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Doctor, haath par khujli wale daane ho gaye hain, ek hafte se."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Kahan kahan?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Dono haath par, aur thoda gardan par."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Bukhar? Koi naya sabun ya cream?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Bukhar nahi. Naya sabun liya tha, usi ke baad shuru hua."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Koi dawa chal rahi hai? Allergy?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Koi dawa nahi. Allergy nahi."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Skin dekhta hoon. Dono forearms par erythematous papules hain, excoriation ke nishan. Face clear."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Yeh contact dermatitis lag raha hai, naye sabun se."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Levocet 5, ek tablet roz raat ko, paanch din. Candid cream, din mein do baar, patli layer, saat din."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Sabun band kar dijiye, sirf plain paani se nahiye, moisturiser laga dijiye."
+  },
+  {
+   "speaker": "patient",
+   "text": "Nahaane ke baad lagaun cream?"
+  },
+  {
+   "speaker": "doctor",
+   "text": "Haan, nahaane ke baad sukhne par. Ek hafte baad dikhaiye, theek na ho to."
+  },
+  {
+   "speaker": "patient",
+   "text": "Theek hai doctor, thank you."
+  }
+ ],
+ "gold": {
+  "complaint": [
+   "rash",
+   "itching"
+  ],
+  "duration": "1 week",
+  "past_medical": [],
+  "current_medication": [],
+  "allergy": [],
+  "vitals": [],
+  "diagnosis": [
+   "contact dermatitis"
+  ],
+  "prescription": [
+   {
+    "drug": "levocet",
+    "strength": "5",
+    "frequency": "once",
+    "duration": "5 days"
+   },
+   {
+    "drug": "candid",
+    "strength": "",
+    "frequency": "twice",
+    "duration": "7 days"
+   }
+  ],
+  "investigations": [],
+  "follow_up": [
+   "1 week",
+   "ek hafte"
+  ]
+ },
+ "order": 7
+}
