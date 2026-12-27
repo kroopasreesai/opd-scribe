@@ -1,0 +1,147 @@
+{
+ "cases": [
+  {
+   "id": "acidity",
+   "title": "Burning in the stomach, two weeks",
+   "fields_expected": 9,
+   "fields_found": 8,
+   "missed": [
+    "inv:h pylori"
+   ],
+   "unsupported": 1,
+   "conflicts": 0,
+   "ok": 13,
+   "llm_s": 3.13,
+   "cost_inr": 0.146,
+   "tokens_in": 2020,
+   "tokens_out": 1811,
+   "wall_s": 3.1
+  },
+  {
+   "id": "fever_urti",
+   "title": "Fever 3 days, diabetic, sulfa allergy",
+   "fields_expected": 17,
+   "fields_found": 17,
+   "missed": [],
+   "unsupported": 0,
+   "conflicts": 0,
+   "ok": 29,
+   "llm_s": 3.79,
+   "cost_inr": 0.222,
+   "tokens_in": 2561,
+   "tokens_out": 2851,
+   "wall_s": 3.8
+  },
+  {
+   "id": "knee_pain",
+   "title": "Knee pain, six months",
+   "fields_expected": 9,
+   "fields_found": 9,
+   "missed": [],
+   "unsupported": 0,
+   "conflicts": 0,
+   "ok": 13,
+   "llm_s": 2.24,
+   "cost_inr": 0.125,
+   "tokens_in": 2047,
+   "tokens_out": 1484,
+   "wall_s": 2.2
+  },
+  {
+   "id": "diabetes_followup",
+   "title": "Diabetes follow-up with numb feet",
+   "fields_expected": 15,
+   "fields_found": 12,
+   "missed": [
+    "complaint:tired",
+    "complaint:numb",
+    "fu:teen mahine"
+   ],
+   "unsupported": 0,
+   "conflicts": 0,
+   "ok": 23,
+   "llm_s": 3.23,
+   "cost_inr": 0.188,
+   "tokens_in": 2159,
+   "tokens_out": 2418,
+   "wall_s": 3.2
+  },
+  {
+   "id": "hypertension_review",
+   "title": "Blood pressure not at goal",
+   "fields_expected": 13,
+   "fields_found": 10,
+   "missed": [
+    "past_medical:hypertension",
+    "dx:hypertension",
+    "fu:chaar hafte"
+   ],
+   "unsupported": 0,
+   "conflicts": 0,
+   "ok": 17,
+   "llm_s": 3.1,
+   "cost_inr": 0.178,
+   "tokens_in": 1975,
+   "tokens_out": 2309,
+   "wall_s": 3.1
+  },
+  {
+   "id": "paediatric_cough",
+   "title": "Child with cough and fever",
+   "fields_expected": 13,
+   "fields_found": 10,
+   "missed": [
+    "fu:teen din",
+    "rx:cheston",
+    "rx:dolo 250"
+   ],
+   "unsupported": 0,
+   "conflicts": 0,
+   "ok": 20,
+   "llm_s": 2.86,
+   "cost_inr": 0.166,
+   "tokens_in": 2111,
+   "tokens_out": 2090,
+   "wall_s": 2.9
+  },
+  {
+   "id": "antenatal_check",
+   "title": "Antenatal check, 28 weeks",
+   "fields_expected": 11,
+   "fields_found": 10,
+   "missed": [
+    "complaint:backache"
+   ],
+   "unsupported": 1,
+   "conflicts": 0,
+   "ok": 17,
+   "llm_s": 2.59,
+   "cost_inr": 0.152,
+   "tokens_in": 2015,
+   "tokens_out": 1899,
+   "wall_s": 2.6
+  },
+  {
+   "id": "skin_rash",
+   "title": "Itchy rash on both arms",
+   "fields_expected": 8,
+   "fields_found": 7,
+   "missed": [
+    "complaint:rash"
+   ],
+   "unsupported": 0,
+   "conflicts": 0,
+   "ok": 11,
+   "llm_s": 2.13,
+   "cost_inr": 0.122,
+   "tokens_in": 1967,
+   "tokens_out": 1462,
+   "wall_s": 2.1
+  }
+ ],
+ "field_recall": 87.4,
+ "unsupported_total": 2,
+ "median_llm_s": 2.98,
+ "avg_cost_inr": 0.16,
+ "note": "8 scripted Hinglish consultations, scored against a gold note per case. Recall counts each expected field (complaint, duration, history, medicine, allergy, vital, diagnosis, drug with strength and frequency, investigation, follow-up). Unsupported counts lines the server could not tie to a transcript turn. No audio in this run: the transcript is the script."
+}
