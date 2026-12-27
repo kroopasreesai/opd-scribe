@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OPD Scribe — a doctor scribe for a busy Indian OPD</title>
+<meta name="description" content="Records an OPD consultation in Hinglish, drafts the note, and shows the doctor exactly which words each line came from.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">OPD <span>Scribe</span></div>
+    <div class="badge">demo · synthetic patients only</div>
+    <div class="spacer"></div>
+    <nav class="tabs">
+      <button data-tab="consult" class="on">Consult</button>
+      <button data-tab="assumptions">Assumptions</button>
+      <button data-tab="evaluation">Evaluation</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <section id="tab-consult">
+      <div class="grid">
+        <div>
+          <div class="card" style="margin-bottom:16px">
+            <h2>Start a consultation</h2>
+            <div class="pad">
+              <p class="hint sharedOnly" hidden><b>Attested consultations are visible to everyone who opens this site. Use synthetic patients only.</b></p>
+              <div class="sources" id="sources"></div>
+
+              <div class="divider"></div>
+
+              <details id="goldBox" style="margin-bottom:12px">
+                <summary>Doctor's answer key (optional, to score this consultation)</summary>
+                <p class="hint">Type what the doctor concluded, not what the drafted note says. One item per line, in English. Scored when you attest.</p>
+                <label class="hint" for="goldDx">Diagnosis</label><textarea id="goldDx" rows="2" style="min-height:0"></textarea>
+                <label class="hint" for="goldRx">Medicines</label><textarea id="goldRx" rows="3" style="min-height:0"></textarea>
+                <label class="hint" for="goldComplaint">Complaints</label><textarea id="goldComplaint" rows="2" style="min-height:0"></textarea>
+                <label class="hint" for="goldInv">Tests ordered</label><textarea id="goldInv" rows="2" style="min-height:0"></textarea>
+              </details>
+
+              <div class="rec">
+                <div class="dot" id="dot"></div>
+                <div class="clock" id="clock">00:00</div>
+                <div class="spacer"></div>
+                <button class="btn primary" id="recBtn">Record</button>
+                <button class="btn" id="stopBtn" disabled>Stop &amp; draft</button>
+              </div>
+              <p class="hint" style="margin:8px 0 0">Speak into the phone or laptop microphone. The consultation is transcribed when you stop, so give it a real minute or two.</p>
+
+              <div class="divider"></div>
+
+              <div class="row">
+                <label class="btn" for="fileInput">Upload a recording</label>
+                <input id="fileInput" type="file" accept="audio/*" hidden>
+                <button class="btn ghost" id="pasteToggle">Paste a transcript</button>
+              </div>
+              <div id="pasteBox" style="display:none;margin-top:10px">
+                <textarea id="pasteText" placeholder="Doctor: Aaiye, kya takleef hai?&#10;Patient: Teen din se bukhar hai."></textarea>
+                <div class="row" style="margin-top:8px"><button class="btn" id="pasteRun">Read it</button></div>
+              </div>
+              <p class="hint" style="margin:10px 0 0">No microphone, or a reviewer in a hurry: every consultation above runs the same pipeline from its scripted transcript. None of them carries audio in this build; recording on your own microphone is the real speech-to-text path.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2>Transcript</h2>
+            <div id="stage"></div>
+            <div class="turns" id="turns"><div class="empty">Nothing yet. Pick a consultation or start recording.</div></div>
+          </div>
+        </div>
+
+        <div class="card" id="noteCard">
+          <h2>Draft note</h2>
+          <div id="noteBody"><div class="empty">The note appears here, with the transcript turn behind every line.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-assumptions" style="display:none">
+      <div class="doc">
+        <h1>Assumptions</h1>
+        <p class="lede">What I decided the product is, what it must never get wrong, and what I left out on purpose. Written for whoever picks this up next.</p>
+
+        <h2>Who it is for</h2>
+        <p>One doctor in a busy Indian OPD: fifteen to forty patients in a three hour session, two to four minutes each, working from a laptop or tablet on the desk with no EMR open and no typist. The note has to be ready when the patient stands up, and it has to be cheaper to accept than to type.</p>
+
+        <h2>What I assumed</h2>
+        <ol>
+          <li>One device at the desk. Not a lapel mic and not a phone call. A phone or laptop microphone in a room with a fan and a corridor outside is the case I built for.</li>
+          <li>Hinglish is the default, not an edge case: Hindi or Kannada grammar with English clinical terms, switching mid-sentence, drug names in English. English only and other Indian languages go through the same recogniser.</li>
+          <li>The historian is often not the patient: a parent for a child, an adult child for an elderly parent. The note records who said what.</li>
+          <li>Vitals usually arrive before the doctor does, from a nurse or the OP slip. The scribe records them when they are read aloud, and never fills them in.</li>
+          <li>The doctor will not type. Every correction is a tap or a one line edit, and nothing in the note is mandatory.</li>
+          <li>The prescription and the advice are the output that matters. The note leads with complaint, findings, diagnosis, drugs, investigations, advice and follow-up, and keeps prose to a minimum.</li>
+          <li>It is a clinical and legal document. The printed Rx carries the doctor's registration number and says it was drafted by the scribe and attested by the doctor.</li>
+          <li>It will be used on patients in a hurry who speak in fragments. A missing detail is normal. A wrong detail is not.</li>
+          <li>It will be judged on audio it has never seen, so a live microphone, a file upload and a pasted transcript all go through the same pipeline.</li>
+          <li>Synthetic data only. No real patient record was used anywhere in this build.</li>
+        </ol>
+
+        <h2>What it must never get wrong</h2>
+        <ul>
+          <li>It never invents a vital, a dose, a duration or an allergy. Anything not said is left out, not filled with a plausible default.</li>
+          <li>It never silently corrects a drug name. A name the local lexicon does not recognise is flagged for the doctor, not rewritten.</li>
+          <li>It blocks acceptance when a prescribed drug's class matches a recorded allergy, and it does not let the doctor attest until that is resolved.</li>
+          <li>It never presents a note as final. The doctor attests, and the note says so until they do.</li>
+          <li>Every line can be traced to the words that produced it, and a number that does not appear in the transcript is surfaced, not smoothed over.</li>
+        </ul>
+
+        <h2>What I left out on purpose</h2>
+        <p>EMR and ABHA integration, live streaming partials, multi-doctor accounts, billing, and any claim of clinical accuracy beyond the consultations in the test set. The FHIR export is shaped after ABDM's OPConsultRecord profile; it is not validated against it.</p>
+
+        <h2>How it works</h2>
+        <ol>
+          <li>Audio is recorded in the browser and sent to the server when the doctor stops.</li>
+          <li>Speech to text runs on Whisper large-v3-turbo on Groq. A second engine can be swapped in by environment variable.</li>
+          <li>A cheap model pass labels who is speaking: doctor, patient, or an attendant answering for the patient.</li>
+          <li>One schema-constrained model call drafts the note in English, with a turn number behind every line.</li>
+          <li>The server attaches the quoted transcript turn, then checks the arithmetic: does the number in the line appear in those turns, is the drug in the lexicon, does its class collide with a recorded allergy.</li>
+          <li>Anything that fails a check lands in the confirmation tray instead of the note, and a drug-allergy conflict blocks attestation.</li>
+        </ol>
+
+        <h2>How I tested it</h2>
+        <p id="evalSummary">The test set is eight scripted Hinglish consultations, each with a gold note. Results are on the Evaluation tab.</p>
+        <p>One limit stated plainly: the demo consultations in this build run from their transcripts, not from audio. I had no licensed way to synthesize Hinglish speech, and I would rather not ship synthetic audio that flatters the recogniser. So the note quality below is measured; the speech recognition is demonstrated by recording on the microphone, not benchmarked. One recording of a real consultation can be dropped in as an audio demo and it runs the same path.</p>
+        <p>The scoring is term matching against the gold note, so a clinical synonym counts as a miss: the model writing "fatigue" where the gold note says "tired" is scored against it. That understates coverage rather than overstating it, which is the direction I would rather be wrong in.</p>
+      </div>
+    </section>
+
+    <section id="tab-evaluation" style="display:none">
+      <div class="doc">
+        <h1>Evaluation</h1>
+        <p class="lede">Scripted Hinglish consultations, each with a gold note, run through note drafting and checks. The point is not a headline number; it is that every number here was measured rather than estimated.</p>
+        <div id="evalBody"><p class="hint">No run recorded yet.</p></div>
+        <h2 id="sessionTitle">Your sessions in this browser</h2>
+        <p class="hint" id="shareMsg" role="status"></p>
+        <p class="hint" id="sessionLede">Added here and to the table above when you attest a note. It is scored only if you typed a doctor's answer key. The attested transcript and note are also kept, so you can reopen them from the Consult tab. All of it stays in this browser until you clear the list.</p>
+        <div id="sessionBody"></div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<div class="actions" id="actions" style="display:none">
+  <div class="wrap">
+    <span id="attestState" class="hint">Draft only. The doctor must attest.</span>
+    <span id="evalMsg" class="hint" role="status"></span>
+    <button class="btn" id="retrySave" hidden>Add to shared list</button>
+    <div class="spacer"></div>
+    <button class="btn" id="copyBtn">Copy for EMR</button>
+    <button class="btn" id="fhirBtn">Export FHIR JSON</button>
+    <button class="btn" id="printBtn">Print Rx</button>
+    <button class="btn primary" id="attestBtn">Attest note</button>
+  </div>
+</div>
+
+<div id="print-rx"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
