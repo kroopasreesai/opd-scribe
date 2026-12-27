@@ -1,0 +1,121 @@
+{
+ "id": "acidity",
+ "title": "Burning in the stomach, two weeks",
+ "blurb": "28-year-old with two weeks of epigastric burning. A short consult that tests a PPI course, an H pylori test and dietary advice.",
+ "audio": "acidity.wav",
+ "patient": {
+  "name": "Demo patient E",
+  "age": "28",
+  "sex": "male"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "text": "Kya takleef hai?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Doctor, do hafte se pet ke upar jalan hoti hai, khane ke baad zyada."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Khali pet mein hoti hai ya khane ke baad?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Khane ke baad. Aur raat ko letne par bhi."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Ulti? Khoon? Kala pakhana?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Nahi, aisa kuch nahi."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Chai, coffee, smoking?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Chai din mein paanch. Smoking nahi. Kabhi beer."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Koi dawa chal rahi hai? Allergy?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Koi dawa nahi. Allergy nahi."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Pet check karta hoon. Epigastric tenderness hai, guarding nahi. Liver spleen normal."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Yeh acid peptic disease lag raha hai, gastritis ya reflux."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Pan 40, ek tablet roz, subah nashte se aadha ghanta pehle, chaudah din. Cyclopam, ek tablet din mein do baar, teen din dard ke liye."
+  },
+  {
+   "speaker": "doctor",
+   "text": "H pylori stool antigen karwa lijiye."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Chai kam kariye, teekha aur fried khana band, khane ke turant baad mat soiye, sar thoda uncha rakhiye."
+  },
+  {
+   "speaker": "patient",
+   "text": "Chaudah din dawa leni hai?"
+  },
+  {
+   "speaker": "doctor",
+   "text": "Haan, poore chaudah din. Do hafte baad report leke aaiye."
+  },
+  {
+   "speaker": "patient",
+   "text": "Theek hai doctor."
+  }
+ ],
+ "gold": {
+  "complaint": [
+   "burning"
+  ],
+  "duration": "2 weeks",
+  "past_medical": [],
+  "current_medication": [],
+  "allergy": [],
+  "vitals": [],
+  "diagnosis": [
+   "gastritis",
+   "reflux"
+  ],
+  "prescription": [
+   {
+    "drug": "pan 40",
+    "strength": "40",
+    "frequency": "once",
+    "duration": "14 days"
+   },
+   {
+    "drug": "cyclopam",
+    "strength": "",
+    "frequency": "twice",
+    "duration": "3 days"
+   }
+  ],
+  "investigations": [
+   "h pylori"
+  ],
+  "follow_up": [
+   "2 weeks",
+   "do hafte"
+  ]
+ },
+ "order": 4
+}
