@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: opd-scribe
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: ASR_MODEL
+        value: whisper-large-v3-turbo
+      - key: LLM_MODEL
+        value: openai/gpt-oss-120b
+      - key: ROLE_MODEL
+        value: openai/gpt-oss-20b
