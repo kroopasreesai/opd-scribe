@@ -1,0 +1,120 @@
+{
+ "id": "hypertension_review",
+ "title": "Blood pressure not at goal",
+ "blurb": "58-year-old on one BP tablet, reading 150/95 today. Tests a refill decision, a second drug and baseline bloods.",
+ "audio": "hypertension_review.wav",
+ "patient": {
+  "name": "Demo patient F",
+  "age": "58",
+  "sex": "male"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "text": "Aaiye. BP ki dawa chal rahi hai?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Haan doctor, Telma 40 roz subah."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Koi takleef?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Kabhi kabhi sar dard hota hai, pichhle hafte do baar."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Dawa chhodi thi kya?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Do teen din bhool gaya tha."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Namak kaise khate hain? Exercise?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Namak zyada hai. Exercise nahi karta."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Aur koi dawa? Sugar? Allergy?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Sugar nahi. Allergy nahi. Koi aur dawa nahi."
+  },
+  {
+   "speaker": "doctor",
+   "text": "BP check karta hoon. 150 by 95, dobara 148 by 94. Pulse 82."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Yeh controlled nahi hai. Telma 40 chalu rakhiye, Amlopres 5 roz raat ko add kar raha hoon."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Lipid profile, creatinine aur ECG karwa lijiye."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Namak din mein paanch gram se kam, roz aadha ghanta walk, wazan kam kariye."
+  },
+  {
+   "speaker": "patient",
+   "text": "Dono dawa roz leni hai?"
+  },
+  {
+   "speaker": "doctor",
+   "text": "Haan, roz. Chaar hafte baad BP check karane aaiye, report ke saath."
+  },
+  {
+   "speaker": "patient",
+   "text": "Theek hai doctor, thank you."
+  }
+ ],
+ "gold": {
+  "complaint": [
+   "headache"
+  ],
+  "duration": "",
+  "past_medical": [
+   "hypertension"
+  ],
+  "current_medication": [
+   "telma"
+  ],
+  "allergy": [],
+  "vitals": [
+   "150",
+   "95",
+   "82"
+  ],
+  "diagnosis": [
+   "hypertension"
+  ],
+  "prescription": [
+   {
+    "drug": "amlopres",
+    "strength": "5",
+    "frequency": "once",
+    "duration": ""
+   }
+  ],
+  "investigations": [
+   "lipid",
+   "creatinine",
+   "ecg"
+  ],
+  "follow_up": [
+   "4 weeks",
+   "chaar hafte"
+  ]
+ },
+ "order": 5
+}
