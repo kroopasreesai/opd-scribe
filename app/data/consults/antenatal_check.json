@@ -1,0 +1,122 @@
+{
+ "id": "antenatal_check",
+ "title": "Antenatal check, 28 weeks",
+ "blurb": "26-year-old at 28 weeks with mild backache. Tests pregnancy vocabulary, supplements as current medicines and a growth scan.",
+ "audio": "antenatal_check.wav",
+ "patient": {
+  "name": "Demo patient G",
+  "age": "26",
+  "sex": "female"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "text": "Aaiye. Kaisi tabiyat hai?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Theek hoon doctor. Bas kamar mein halka dard hai."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Kitne hafte hue? Last scan kab hua?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Aathaees hafte. Scan chhah hafte pehle hua tha."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Baby ka movement theek hai?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Haan, din mein kaafi baar hota hai."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Koi bleeding, paani, sujan?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Nahi, kuch nahi."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Kaun si dawa le rahi hain?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Livogen roz, aur Shelcal roz raat ko."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Koi allergy? Pehle koi problem?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Allergy nahi. Pehla baby hai, koi problem nahi."
+  },
+  {
+   "speaker": "doctor",
+   "text": "BP 110 by 70. Weight 62. Pet check karta hoon, fundal height theek hai, baby ka heartbeat 140."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Sab theek hai. Kamar ka dard posture se hai, aaram kariye."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Livogen aur Shelcal chalu rakhiye. Iron khane ke baad, calcium raat ko."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Hb aur growth scan karwa lijiye."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Kick count roz kariye. Bleeding, paani jaana, ya tez sar dard ho to turant aaiye."
+  },
+  {
+   "speaker": "patient",
+   "text": "Agli visit kab?"
+  },
+  {
+   "speaker": "doctor",
+   "text": "Do hafte baad, scan report ke saath."
+  },
+  {
+   "speaker": "patient",
+   "text": "Ji doctor, thank you."
+  }
+ ],
+ "gold": {
+  "complaint": [
+   "backache"
+  ],
+  "duration": "",
+  "past_medical": [],
+  "current_medication": [
+   "livogen",
+   "shelcal"
+  ],
+  "allergy": [],
+  "vitals": [
+   "110",
+   "70",
+   "62",
+   "140"
+  ],
+  "diagnosis": [],
+  "prescription": [],
+  "investigations": [
+   "hb",
+   "scan"
+  ],
+  "follow_up": [
+   "2 weeks",
+   "do hafte"
+  ]
+ },
+ "order": 6
+}
