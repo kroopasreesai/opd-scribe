@@ -1,0 +1,209 @@
+{
+ "id": "fever_urti",
+ "title": "Fever 3 days, diabetic, sulfa allergy",
+ "blurb": "54-year-old man, type 2 diabetes, three days of fever and cough. Exercises duration, comorbidity, a current medicine, an allergy, vitals read aloud, two prescriptions and a follow-up.",
+ "audio": "fever_urti.wav",
+ "patient": {
+  "name": "Demo patient A",
+  "age": "54",
+  "sex": "male"
+ },
+ "turns": [
+  {
+   "speaker": "doctor",
+   "text": "Aaiye, baithiye. Kya takleef hai?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Doctor sahab, teen din se bukhar hai, aur khansi bhi."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Teen din se bukhar. Ghar pe temperature kitna aaya?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Kal raat 102 tak chala gaya tha. Crocin liya tha, thoda utra."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Khansi dry hai ya balgam aa raha hai?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Shuru mein dry thi. Aaj subah thoda balgam aaya, safed colour ka."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Saans lene mein takleef hai? Chest mein dard?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Nahi, saans theek hai. Bas body pain hai aur sar dard."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Khana khane mein kaisa hai? Bhookh hai?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Bhookh kam hai, do din se theek se khaya nahi."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Office jate hain? Ghar mein kisi ko bukhar tha?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Haan, office jata hoon. Biwi ko do din pehle halka bukhar tha, ab theek hai."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Smoking, alcohol?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Smoking nahi. Kabhi kabhi daru, mahine mein ek do baar."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Family mein sugar ya BP?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Papa ko sugar tha."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Aapko khud sugar hai na? Kab se?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Haan doctor, chhe saal se. Glycomet 500 leta hoon, subah shaam."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Glycomet 500, twice daily. BP ki koi dawa?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Nahi. Aur allergy? Bas Septran se rash aa gaya tha, bahut saal pehle."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Septran se rash, noted. Sulfa allergy hai. Theek hai, main temperature aur BP check kar leta hoon."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Temperature 101.2. BP 138 by 86. Pulse 98. SpO2 97. Saans theek hai."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Gala check karta hoon. Throat mein mild congestion hai. Chest clear hai, dono side."
+  },
+  {
+   "speaker": "patient",
+   "text": "Doctor, raat ko pasina bhi aa raha hai."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Raat ko pasina, theek hai. Sugar ka last report kab ka hai?"
+  },
+  {
+   "speaker": "patient",
+   "text": "Do mahine pehle. HbA1c 7.8 tha."
+  },
+  {
+   "speaker": "doctor",
+   "text": "HbA1c 7.8, do mahine pehle. Is baar bhi karwa lenge."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Dekhiye, yeh acute febrile illness hai, viral upper respiratory infection lag raha hai. Diabetes ke saath infection jaldi settle nahi hota, isliye main dawa de raha hoon."
+  },
+  {
+   "speaker": "patient",
+   "text": "Theek hai doctor."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Dolo 650, ek tablet din mein teen baar, khane ke baad, teen din. Bukhar 100 se upar ho to bhi le sakte hain."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Azithral 500, ek tablet roz, subah khane ke baad, teen din. Sulfa nahi de raha, kyunki aapko Septran se rash aaya tha."
+  },
+  {
+   "speaker": "patient",
+   "text": "Aur Glycomet?"
+  },
+  {
+   "speaker": "doctor",
+   "text": "Glycomet 500 chalu rakhiye, subah shaam, khane ke baad. Bukhar mein sugar thoda badh sakta hai, roz check kariye."
+  },
+  {
+   "speaker": "doctor",
+   "text": "CBC karwa lijiye aaj, aur fasting sugar bhi. Report leke Monday aa jaiye."
+  },
+  {
+   "speaker": "patient",
+   "text": "Monday, theek hai."
+  },
+  {
+   "speaker": "doctor",
+   "text": "Agar bukhar 48 ghante mein kam na ho, ya saans phoolne lage, ya ulti ho, turant aa jaiye. Paani zyada piye, ORS bhi le sakte hain."
+  },
+  {
+   "speaker": "patient",
+   "text": "Ji doctor. Main Monday aata hoon. Thank you."
+  }
+ ],
+ "gold": {
+  "complaint": [
+   "fever",
+   "cough"
+  ],
+  "duration": "3 days",
+  "past_medical": [
+   "diabetes"
+  ],
+  "current_medication": [
+   "glycomet"
+  ],
+  "allergy": [
+   "septran"
+  ],
+  "vitals": [
+   "101.2",
+   "138",
+   "86",
+   "98",
+   "97"
+  ],
+  "diagnosis": [
+   "febrile",
+   "upper respiratory"
+  ],
+  "prescription": [
+   {
+    "drug": "dolo",
+    "strength": "650",
+    "frequency": "three times",
+    "duration": "3"
+   },
+   {
+    "drug": "azithral",
+    "strength": "500",
+    "frequency": "once",
+    "duration": "3"
+   }
+  ],
+  "investigations": [
+   "cbc"
+  ],
+  "follow_up": [
+   "monday"
+  ]
+ },
+ "order": 0
+}
